@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="FIXO Help Center - Find answers to common questions about using FIXO for home services in Cameroon.">
+    <title>Help Center - FIXO Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/language-toggle.css">
+    <link rel="canonical" href="https://fixoapp.com/help">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230B3C6F'/><text x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='18' fill='white'>F</text><circle cx='24' cy='8' r='4' fill='%23FF6B00'/></svg>">
+
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="loading-screen" id="loadingScreen" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <span class="loader-brand">FIXO</span>
+        </div>
+    </div>
+    <header class="header" id="header" role="banner">
+        <nav class="nav container" role="navigation" aria-label="Main navigation">
+            <a href="index.html" class="nav-logo" aria-label="FIXO Home">
+                <svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <text x="0" y="30" font-family="Poppins, sans-serif" font-weight="800" font-size="28" fill="#0B3C6F">FIXO</text>
+                    <circle cx="105" cy="12" r="4" fill="#FF6B00"/>
+                </svg>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link" data-translate="nav_home">Home</a></li>
+                    <li><a href="index.html#services" class="nav-link" data-translate="nav_services">Services</a></li>
+                    <li><a href="index.html#how-it-works" class="nav-link" data-translate="nav_how">How It Works</a></li>
+                    <li><a href="about.html" class="nav-link" data-translate="nav_about">About</a></li>
+                    <li><a href="blog.html" class="nav-link" data-translate="nav_blog">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link" data-translate="nav_contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="lang-switch">
+                        <button class="lang-btn" id="langBtn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <ellipse cx="12" cy="12" rx="4" ry="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                            </svg>
+                            <span id="langLabel">FR</span>
+                        </button>
+                    </div>
+                    <a href="index.html#waitlist" class="btn btn-primary btn-sm" data-translate="nav_join_waitlist">Join Waitlist</a>
+                    <a href="index.html#become-worker" class="btn btn-outline btn-sm" data-translate="nav_become_worker">Become a Worker</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <span class="section-tag" data-translate="help_tag">Support</span>
+                <h1 data-translate="help_title">Help Center</h1>
+                <p data-translate="help_description">Find answers to common questions about using FIXO.</p>
+                <div style="max-width:500px;margin:var(--space-8) auto 0;">
+                    <div class="form-group">
+                        <input type="text" data-translate="help_search" placeholder="Search for answers..." style="background:white;">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page-content">
+            <div class="container" style="max-width:900px;">
+                <div class="grid-4" style="margin-bottom:var(--space-12);">
+                    <a href="#customers" class="card" style="text-align:center;">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" style="margin:0 auto var(--space-3);">
+                            <circle cx="24" cy="24" r="22" fill="#EEF2FF" stroke="#0B3C6F" stroke-width="2"/>
+                            <circle cx="20" cy="20" r="6" fill="#0B3C6F"/>
+                            <circle cx="32" cy="20" r="6" fill="#0B3C6F"/>
+                            <path d="M16 32c0-4 4-7 8-7s8 3 8 7" stroke="#0B3C6F" stroke-width="2"/>
+                        </svg>
+                        <h3 data-translate="help_category_customers">For Customers</h3>
+                        <p style="color:var(--gray-500);font-size:0.813rem;" data-translate="help_category_customers_desc">Booking & payments</p>
+                    </a>
+                    <a href="#workers" class="card" style="text-align:center;">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" style="margin:0 auto var(--space-3);">
+                            <circle cx="24" cy="24" r="22" fill="#EEF2FF" stroke="#0B3C6F" stroke-width="2"/>
+                            <rect x="16" y="14" width="16" height="10" rx="2" stroke="#0B3C6F" stroke-width="2"/>
+                            <path d="M20 24v6c0 2 2 4 4 4s4-2 4-4v-6" stroke="#0B3C6F" stroke-width="2"/>
+                        </svg>
+                        <h3 data-translate="help_category_workers">For Workers</h3>
+                        <p style="color:var(--gray-500);font-size:0.813rem;" data-translate="help_category_workers_desc">Jobs & earnings</p>
+                    </a>
+                    <a href="#payments" class="card" style="text-align:center;">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" style="margin:0 auto var(--space-3);">
+                            <circle cx="24" cy="24" r="22" fill="#EEF2FF" stroke="#0B3C6F" stroke-width="2"/>
+                            <rect x="12" y="16" width="24" height="16" rx="2" stroke="#0B3C6F" stroke-width="2"/>
+                            <line x1="12" y1="22" x2="36" y2="22" stroke="#0B3C6F" stroke-width="2"/>
+                        </svg>
+                        <h3 data-translate="help_category_payments">Payments</h3>
+                        <p style="color:var(--gray-500);font-size:0.813rem;" data-translate="help_category_payments_desc">Mobile Money & billing</p>
+                    </a>
+                    <a href="#safety" class="card" style="text-align:center;">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" style="margin:0 auto var(--space-3);">
+                            <circle cx="24" cy="24" r="22" fill="#EEF2FF" stroke="#0B3C6F" stroke-width="2"/>
+                            <path d="M24 14l-8 8 8 8M24 22h12" stroke="#0B3C6F" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="24" cy="30" r="2" fill="#0B3C6F"/>
+                        </svg>
+                        <h3 data-translate="help_category_safety">Safety</h3>
+                        <p style="color:var(--gray-500);font-size:0.813rem;" data-translate="help_category_safety_desc">Trust & security</p>
+                    </a>
+                </div>
+                <div id="customers" class="content-section">
+                    <h2 data-translate="help_category_customers">For Customers</h2>
+                    <div style="display:flex;flex-direction:column;gap:var(--space-3);margin-top:var(--space-6);">
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_customer_1_q">How do I book a service on FIXO?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_customer_1_a1">Booking a service is simple:</p>
+                                <ol style="margin-left:var(--space-4);margin-top:var(--space-2);">
+                                    <li data-translate="help_faq_customer_1_step1">Download the FIXO app or visit our website</li>
+                                    <li data-translate="help_faq_customer_1_step2">Select the service you need</li>
+                                    <li data-translate="help_faq_customer_1_step3">Describe your job and set your budget</li>
+                                    <li data-translate="help_faq_customer_1_step4">Get matched with nearby verified workers</li>
+                                    <li data-translate="help_faq_customer_1_step5">Choose a worker and schedule the service</li>
+                                </ol>
+                            </div>
+                        </details>
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_customer_2_q">How are workers verified?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_customer_2_a1">Every worker undergoes comprehensive verification:</p>
+                                <ul style="margin-left:var(--space-4);margin-top:var(--space-2);">
+                                    <li data-translate="help_faq_customer_2_item1">Identity document verification</li>
+                                    <li data-translate="help_faq_customer_2_item2">Background checks</li>
+                                    <li data-translate="help_faq_customer_2_item3">Skills assessment</li>
+                                    <li data-translate="help_faq_customer_2_item4">In-person or video interview</li>
+                                    <li data-translate="help_faq_customer_2_item5">Reference checks</li>
+                                </ul>
+                            </div>
+                        </details>
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_customer_3_q">What if I'm not satisfied with the service?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_customer_3_a1">Your satisfaction is our priority:</p>
+                                <ul style="margin-left:var(--space-4);margin-top:var(--space-2);">
+                                    <li data-translate="help_faq_customer_3_item1">Contact our support team within 24 hours</li>
+                                    <li data-translate="help_faq_customer_3_item2">We will investigate the issue</li>
+                                    <li data-translate="help_faq_customer_3_item3">You may be eligible for a refund or re-service</li>
+                                    <li data-translate="help_faq_customer_3_item4">Your feedback helps us maintain quality standards</li>
+                                </ul>
+                            </div>
+                        </details>
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_customer_4_q">Can I cancel a booking?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_customer_4_a1">Yes, our cancellation policy:</p>
+                                <ul style="margin-left:var(--space-4);margin-top:var(--space-2);">
+                                    <li data-translate="help_faq_customer_4_item1">Cancel up to 2 hours before for a full refund</li>
+                                    <li data-translate="help_faq_customer_4_item2">Late cancellations may incur a small fee</li>
+                                    <li data-translate="help_faq_customer_4_item3">If the worker doesn't show up, you get a full refund</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <div id="workers" class="content-section">
+                    <h2 data-translate="help_category_workers">For Workers</h2>
+                    <div style="display:flex;flex-direction:column;gap:var(--space-3);margin-top:var(--space-6);">
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_worker_1_q">How do I become a FIXO worker?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_worker_1_a1">To join FIXO as a worker:</p>
+                                <ol style="margin-left:var(--space-4);margin-top:var(--space-2);">
+                                    <li data-translate="help_faq_worker_1_step1">Click Become a Worker on our website</li>
+                                    <li data-translate="help_faq_worker_1_step2">Fill out the application form</li>
+                                    <li data-translate="help_faq_worker_1_step3">Submit required documents</li>
+                                    <li data-translate="help_faq_worker_1_step4">Complete the verification process</li>
+                                    <li data-translate="help_faq_worker_1_step5">Start receiving job requests</li>
+                                </ol>
+                            </div>
+                        </details>
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_worker_2_q">How and when do I get paid?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_worker_2_a1">Workers receive secure weekly payouts every Friday directly to their Mobile Money account. All payments are processed 48 hours after job completion.</p>
+                            </div>
+                        </details>
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_worker_3_q">What fees does FIXO charge workers?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_worker_3_a1">FIXO charges a small service fee on each completed job. The fee is transparent and displayed before you accept any job. No hidden charges.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <div id="payments" class="content-section">
+                    <h2 data-translate="help_category_payments">Payments & Billing</h2>
+                    <div style="display:flex;flex-direction:column;gap:var(--space-3);margin-top:var(--space-6);">
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_payment_1_q">What payment methods are accepted?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_payment_1_a1">FIXO currently supports:</p>
+                                <ul style="margin-left:var(--space-4);margin-top:var(--space-2);">
+                                    <li data-translate="help_faq_payment_1_item1">MTN Mobile Money (MoMo)</li>
+                                    <li data-translate="help_faq_payment_1_item2">Orange Money</li>
+                                </ul>
+                                <p style="margin-top:var(--space-2);" data-translate="help_faq_payment_1_a2">More payment options will be added.</p>
+                            </div>
+                        </details>
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_payment_2_q">Is my payment information secure?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_payment_2_a1">Absolutely. All payments are processed through secure, encrypted channels. FIXO does not store your Mobile Money credentials.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <div id="safety" class="content-section">
+                    <h2 data-translate="help_category_safety">Safety & Trust</h2>
+                    <div style="display:flex;flex-direction:column;gap:var(--space-3);margin-top:var(--space-6);">
+                        <details class="card" style="cursor:pointer;">
+                            <summary style="font-weight:600;padding:var(--space-4);" data-translate="help_faq_safety_1_q">How does FIXO ensure my safety?</summary>
+                            <div style="padding:0 var(--space-4) var(--space-4);color:var(--gray-600);">
+                                <p data-translate="help_faq_safety_1_a1">Safety is our top priority:</p>
+                                <ul style="margin-left:var(--space-4);margin-top:var(--space-2);">
+                                    <li data-translate="help_faq_safety_1_item1">Comprehensive worker background checks</li>
+                                    <li data-translate="help_faq_safety_1_item2">Identity verification for all users</li>
+                                    <li data-translate="help_faq_safety_1_item3">Secure in-app payments</li>
+                                    <li data-translate="help_faq_safety_1_item4">Real-time job tracking</li>
+                                    <li data-translate="help_faq_safety_1_item5">24/7 customer support</li>
+                                    <li data-translate="help_faq_safety_1_item6">Review and rating system</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <div style="text-align:center;margin-top:var(--space-16);padding:var(--space-12);background:var(--off-white);border-radius:var(--radius-2xl);">
+                    <h2 style="margin-bottom:var(--space-3);" data-translate="help_still_need">Still need help?</h2>
+                    <p style="color:var(--gray-600);margin-bottom:var(--space-6);" data-translate="help_still_need_text">Our support team is available 24/7 to assist you.</p>
+                    <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;">
+                        <a href="contact.html" class="btn btn-primary btn-lg">
+                            <span data-translate="help_contact_support">Contact Support</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:hello@fixoapp.com" class="btn btn-outline btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M2 6l8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            <span data-translate="help_email_us">Email Us</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <svg width="100" height="32" viewBox="0 0 100 32" fill="none">
+                            <text x="0" y="26" font-family="Poppins, sans-serif" font-weight="800" font-size="24" fill="white">FIXO</text>
+                            <circle cx="88" cy="10" r="4" fill="#FF6B00"/>
+                        </svg>
+                    </a>
+                    <p data-translate="footer_brand_text">Connecting Cameroon with trusted home service professionals.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/>
+                                <path d="M14 8h-2a3 3 0 00-3 3v1H8v2h1v4h2v-4h2l.5-2H11V11a.5.5 0 01.5-.5H14V8z" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/>
+                                <path d="M8 8l4 4-4 4M12 12h4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="4" stroke="white" stroke-width="2"/>
+                                <circle cx="17" cy="7" r="1" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/>
+                                <rect x="8" y="9" width="3" height="8" fill="white"/>
+                                <circle cx="9.5" cy="7.5" r="1.5" fill="white"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4 data-translate="footer_company">Company</h4>
+                    <ul>
+                        <li><a href="about.html" data-translate="footer_about">About Us</a></li>
+                        <li><a href="careers.html" data-translate="footer_careers">Careers</a></li>
+                        <li><a href="press.html" data-translate="footer_press">Press</a></li>
+                        <li><a href="blog.html" data-translate="footer_blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-translate="footer_support">Support</h4>
+                    <ul>
+                        <li><a href="contact.html" data-translate="footer_contact_us">Contact Us</a></li>
+                        <li><a href="help.html" data-translate="footer_help">Help Center</a></li>
+                        <li><a href="privacy.html" data-translate="footer_safety">Safety</a></li>
+                        <li><a href="terms.html" data-translate="footer_guidelines">Community Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-translate="footer_legal">Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-translate="footer_privacy">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-translate="footer_terms">Terms of Service</a></li>
+                        <li><a href="privacy.html" data-translate="footer_cookies">Cookie Policy</a></li>
+                        <li><a href="privacy.html" data-translate="footer_data">Data Protection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-translate="footer_contact_title">Contact</h4>
+                    <a href="mailto:hello@fixoapp.com" class="footer-contact-link">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect x="2" y="4" width="16" height="12" rx="2" stroke="white" stroke-width="1.5"/>
+                            <path d="M2 6l8 6 8-6" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        hello@fixoapp.com
+                    </a>
+                    <a href="tel:+237683771808" class="footer-contact-link">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect x="4" y="2" width="12" height="16" rx="2" stroke="white" stroke-width="1.5"/>
+                            <circle cx="10" cy="15" r="1" fill="white"/>
+                        </svg>
+                        +237 6 83 77 18 08
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer_copyright">&copy; 2026 FIXO Technologies. All rights reserved. Made with dedication in Cameroon.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/form-handler.js"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/language-manager.js"></script>
+</body>
+</html>

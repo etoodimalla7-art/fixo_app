@@ -1,0 +1,221 @@
+/* ===========================================
+   LANGUAGE TOGGLE BUTTON STYLES
+   Clean, professional design matching FIXO brand
+   =========================================== */
+
+   .lang-switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.lang-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 16px;
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 60px;
+    cursor: pointer;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #0B3C6F;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+    outline: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.lang-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #0B3C6F;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    border-radius: 60px;
+    z-index: 0;
+}
+
+.lang-btn:hover {
+    border-color: #0B3C6F;
+    background: #f8fafc;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(11, 60, 111, 0.1);
+}
+
+.lang-btn:hover::before {
+    opacity: 0;
+}
+
+.lang-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(11, 60, 111, 0.08);
+}
+
+.lang-btn:focus-visible {
+    border-color: #0B3C6F;
+    box-shadow: 0 0 0 3px rgba(11, 60, 111, 0.15);
+}
+
+.lang-btn svg {
+    flex-shrink: 0;
+    color: #64748b;
+    transition: color 0.25s ease;
+    z-index: 1;
+    width: 15px;
+    height: 15px;
+}
+
+.lang-btn:hover svg {
+    color: #0B3C6F;
+}
+
+#langLabel {
+    font-weight: 700;
+    font-size: 0.7rem;
+    letter-spacing: 0.8px;
+    color: #0B3C6F;
+    z-index: 1;
+    transition: color 0.25s ease;
+}
+
+.lang-btn:hover #langLabel {
+    color: #0B3C6F;
+}
+
+/* Subtle pulse animation on first load to draw attention */
+@keyframes langPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(11, 60, 111, 0.2); }
+    50% { box-shadow: 0 0 0 6px rgba(11, 60, 111, 0); }
+}
+
+.lang-btn.pulse {
+    animation: langPulse 2s ease-in-out 1;
+}
+
+/* Active state when language is switched */
+.lang-btn.switched {
+    border-color: #FF6B00;
+    background: #fff8f5;
+}
+
+.lang-btn.switched svg {
+    color: #FF6B00;
+}
+
+.lang-btn.switched #langLabel {
+    color: #FF6B00;
+}
+
+/* ===========================================
+   MOBILE RESPONSIVE
+   =========================================== */
+
+@media (max-width: 1023px) {
+    .lang-switch {
+        width: 100%;
+        margin-bottom: 4px;
+    }
+    
+    .lang-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 10px 20px;
+        font-size: 0.85rem;
+        border-radius: 50px;
+        background: #f8fafc;
+    }
+    
+    .lang-btn:hover {
+        background: #eef2f6;
+    }
+    
+    #langLabel {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .lang-btn {
+        padding: 9px 18px;
+        font-size: 0.8rem;
+        gap: 6px;
+    }
+    
+    .lang-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    #langLabel {
+        font-size: 0.7rem;
+        letter-spacing: 0.6px;
+    }
+}
+
+/* ===========================================
+   HIGH CONTRAST / ACCESSIBILITY
+   =========================================== */
+
+@media (prefers-contrast: high) {
+    .lang-btn {
+        border: 2px solid #0B3C6F;
+        background: #ffffff;
+    }
+    
+    .lang-btn:hover {
+        background: #0B3C6F;
+    }
+    
+    .lang-btn:hover svg,
+    .lang-btn:hover #langLabel {
+        color: #ffffff;
+    }
+}
+
+/* ===========================================
+   REDUCED MOTION
+   =========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .lang-btn {
+        transition: none;
+    }
+    
+    .lang-btn.pulse {
+        animation: none;
+    }
+}
+
+/* ===========================================
+   DARK MODE SUPPORT (Optional Future Use)
+   =========================================== */
+
+@media (prefers-color-scheme: dark) {
+    /* Uncomment if dark mode is added in the future */
+    /*
+    .lang-btn {
+        background: #1e293b;
+        border-color: #334155;
+        color: #e2e8f0;
+    }
+    
+    .lang-btn:hover {
+        background: #334155;
+        border-color: #64748b;
+    }
+    
+    .lang-btn svg {
+        color: #94a3b8;
+    }
+    
+    #langLabel {
+        color: #e2e8f0;
+    }
+    */
+}

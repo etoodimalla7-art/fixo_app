@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Page not found - FIXO">
+    <meta name="robots" content="noindex, follow">
+    <title>Page Not Found - FIXO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/language-toggle.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230B3C6F'/><text x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='18' fill='white'>F</text><circle cx='24' cy='8' r='4' fill='%23FF6B00'/></svg>">
+
+    <style>
+        .error-page {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: var(--space-8);
+        }
+        .error-code {
+            font-family: var(--font-heading);
+            font-size: clamp(6rem, 15vw, 12rem);
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: var(--space-4);
+        }
+        .error-message {
+            font-size: 1.25rem;
+            color: var(--gray-600);
+            margin-bottom: var(--space-8);
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header" role="banner">
+        <nav class="nav container" role="navigation" aria-label="Main navigation">
+            <a href="index.html" class="nav-logo" aria-label="FIXO Home">
+                <svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <text x="0" y="30" font-family="Poppins, sans-serif" font-weight="800" font-size="28" fill="#0B3C6F">FIXO</text>
+                    <circle cx="105" cy="12" r="4" fill="#FF6B00"/>
+                </svg>
+            </a>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <button class="lang-btn" id="langBtn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <ellipse cx="12" cy="12" rx="4" ry="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                        </svg>
+                        <span id="langLabel">FR</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section class="error-page">
+            <div>
+                <div class="error-code">404</div>
+                <h1 data-translate="error_title">Page Not Found</h1>
+                <p class="error-message" data-translate="error_message">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+                <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;">
+                    <a href="index.html" class="btn btn-primary btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M15 10H3M7 6l-4 4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span data-translate="error_back_home">Back to Home</span>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline btn-lg" data-translate="error_contact">Contact Support</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-bottom" style="border-top:none;padding-top:0;">
+                <p data-translate="footer_copyright">&copy; 2026 FIXO Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/translations.js"></script>
+    <script src="js/language-manager.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+/* ===========================================
+   FIXO - RESPONSIVE STYLES
+   Mobile-First Additional Breakpoints
+   =========================================== */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .hero-stats {
+        gap: var(--space-10);
+    }
+    
+    .stat-value {
+        font-size: 1.75rem;
+    }
+    
+    .worker-card {
+        padding: var(--space-10);
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .section-title {
+        font-size: 2.25rem;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .hero-description {
+        font-size: 1.188rem;
+    }
+    
+    .card {
+        padding: var(--space-8);
+    }
+    
+    .solution-card {
+        padding: var(--space-10);
+    }
+    
+    .waitlist-card {
+        padding: var(--space-12);
+    }
+}
+
+/* Large devices (desktops, 1024px and up) */
+@media (min-width: 1024px) {
+    .section-title {
+        font-size: 2.75rem;
+    }
+    
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    
+    .hero-layout {
+        gap: var(--space-20);
+    }
+    
+    .steps-container {
+        gap: var(--space-8);
+    }
+}
+
+/* Extra large devices (large desktops, 1280px and up) */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1200px;
+    }
+}
+
+/* ===========================================
+   TOUCH DEVICE OPTIMIZATIONS
+   =========================================== */
+
+@media (hover: none) and (pointer: coarse) {
+    /* Increase tap targets on mobile */
+    .btn {
+        min-height: 44px;
+    }
+    
+    .nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+    
+    .form-group input,
+    .form-group select {
+        min-height: 48px;
+    }
+    
+    /* Disable hover effects that may cause issues */
+    .card:hover {
+        transform: none;
+    }
+    
+    .service-card:hover {
+        transform: none;
+    }
+}
+
+/* ===========================================
+   REDUCED MOTION
+   =========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ===========================================
+   HIGH CONTRAST MODE
+   =========================================== */
+
+@media (prefers-contrast: high) {
+    .card,
+    .btn {
+        border: 2px solid currentColor;
+    }
+    
+    .btn-primary {
+        background: #000;
+        color: #fff;
+        border-color: #000;
+    }
+}
+
+/* ===========================================
+   PRINT STYLES
+   =========================================== */
+
+@media print {
+    .header,
+    .footer,
+    .loading-screen,
+    .nav-toggle {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+    
+    a[href]::after {
+        content: " (" attr(href) ")";
+    }
+}
